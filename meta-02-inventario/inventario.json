@@ -1,0 +1,23 @@
+[
+    {
+        "hostname": "rtr-core-01",
+        "ip": "192.168.1.1",
+        "tipo": "router",
+        "fabricante": "cisco",
+        "ativo": true
+    },
+    {
+        "hostname": "frl-1",
+        "ip": "192.168.1.10",
+        "tipo": "firewall",
+        "fabricante": "cisco",
+        "ativo": false
+    },
+    {
+        "hostname": "rtr-core-02",
+        "ip": "192.168.1.20",
+        "tipo": "router",
+        "fabricante": "intelbras",
+        "ativo": true
+    }
+]
